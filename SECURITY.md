@@ -1,6 +1,6 @@
 # Reporting security issues
 
-Use [private vulnerability reporting](https://github.com/exec-software/exec-nil-framework-displacer/security/advisories/new)
+Use [private vulnerability reporting](https://github.com/exec-software/exec-nilf-displacer/security/advisories/new)
 when available. Otherwise, open an issue asking for a private channel without
 publishing exploit details, credentials or private data.
 

@@ -49,7 +49,7 @@ ordinary scrolling can still move the focused row offscreen.
 
 The geometry and focus helpers work on the package's pinned SDK.
 The following drawing example uses the newer
-[canvas clipping API](https://github.com/exec-software/exec-nil-framework/blob/0abfa4e766890467641964438fbe889e67f064a1/docs/standard-library/game.md).
+[canvas clipping API](https://github.com/exec-software/exec-nilf/blob/0abfa4e766890467641964438fbe889e67f064a1/docs/standard-library/game.md).
 Call it during an open frame with the drawing and pointer coordinates
 in the same space.
 

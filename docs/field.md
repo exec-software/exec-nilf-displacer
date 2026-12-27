@@ -140,7 +140,7 @@ clipping and the marker alone would not fit.
 
 ## Connect the canvas
 
-With the [ordered input SDK](https://github.com/exec-software/exec-nil-framework/blob/fc01e2743297905041c870a66b201cac96ddfdf1/docs/standard-library/game.md#text-navigation-and-scrolling),
+With the [ordered input SDK](https://github.com/exec-software/exec-nilf/blob/fc01e2743297905041c870a66b201cac96ddfdf1/docs/standard-library/game.md#text-navigation-and-scrolling),
 call `set-text-input with game, yes` on focus or a fresh tap, then pass
 `no` when focus leaves. Route `input-event-text` to `field-insert` for
 `input-text` events. Use `input-event-shift` at the current `input-key`

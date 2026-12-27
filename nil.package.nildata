@@ -10,7 +10,7 @@ object
   dependencies is an array
     item is an object
       name is "nillayout"
-      git is "https://github.com/exec-software/exec-nil-framework-layout.git"
+      git is "https://github.com/exec-software/exec-nilf-layout.git"
       commit is "d5e7398b882fc7df8923f14294d84109a0122927"
     end object
   end array
