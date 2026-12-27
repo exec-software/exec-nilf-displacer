@@ -44,7 +44,7 @@ same coordinate system as the boxes.
 
 ## Responsive layouts and release inside a row
 
-The [application canvas API](https://github.com/exec-software/exec-nil-framework/blob/0abfa4e766890467641964438fbe889e67f064a1/docs/standard-library/game.md)
+The [application canvas API](https://github.com/exec-software/exec-nilf/blob/0abfa4e766890467641964438fbe889e67f064a1/docs/standard-library/game.md)
 is available in a newer development SDK. The basic example above also
 works on this package's older pinned SDK.
 
@@ -66,8 +66,8 @@ order, including several events that arrive in a single frame.
 3. On `pointer-cancel`, or if the layout changes, discard the capture
    without sending an activation. Keep Space handling independent.
 
-See [Daypack's input loop](https://github.com/exec-software/exec-nil-framework-mobile/blob/eef2c102063cdfcc49c468bb71bf04fc7584961e/examples/daypack/src/main.matrix)
-and its [interaction test](https://github.com/exec-software/exec-nil-framework-mobile/blob/eef2c102063cdfcc49c468bb71bf04fc7584961e/tests/test_daypack.py).
+See [Daypack's input loop](https://github.com/exec-software/exec-nilf-mobile/blob/eef2c102063cdfcc49c468bb71bf04fc7584961e/examples/daypack/src/main.matrix)
+and its [interaction test](https://github.com/exec-software/exec-nilf-mobile/blob/eef2c102063cdfcc49c468bb71bf04fc7584961e/tests/test_daypack.py).
 
 ## Behavior
 

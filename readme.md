@@ -7,7 +7,7 @@ panel can use the [Clay palette](https://github.com/exec-software/exec-displacer
 or supply its own colors.
 
 The application owns the window, input events, focus order, and control state.
-Use the same [layout box](https://github.com/exec-software/exec-nil-framework-layout)
+Use the same [layout box](https://github.com/exec-software/exec-nilf-layout)
 for drawing and hit testing so a label and its control respond together.
 
 [Support Execute Software on Ko-fi](https://ko-fi.com/execsoftware)
@@ -23,7 +23,7 @@ for drawing and hit testing so a label and its control respond together.
 
 ## Use the package
 
-Install Git and a [NIL SDK with source package support](https://github.com/exec-software/exec-nil-framework/blob/874621388dc3ea280c11245ae317490b0163c202/docs/tools/packages.md).
+Install Git and a [NIL SDK with source package support](https://github.com/exec-software/exec-nilf/blob/874621388dc3ea280c11245ae317490b0163c202/docs/tools/packages.md).
 Add this dependency to the project object in `nil.project.nildata`. If the
 array already exists, add just the item. The [package manifest](nil.package.nildata)
 also supplies `nillayout`.
@@ -32,7 +32,7 @@ also supplies `nillayout`.
   dependencies is an array
     item is an object
       name is "nildisplacer"
-      git is "https://github.com/exec-software/exec-nil-framework-displacer.git"
+      git is "https://github.com/exec-software/exec-nilf-displacer.git"
       commit is "bd2dbce59e778d9dbbdb796b53c4fb1844c36d32"
     end object
   end array
@@ -61,18 +61,18 @@ end paragraph
 ```
 
 To draw the row, [add it to a frame loop](docs/checkbox.md#one-row-on-a-fixed-canvas).
-Send each press once. The [Daypack example](https://github.com/exec-software/exec-nil-framework-mobile/blob/master/examples/daypack/src/main.matrix)
+Send each press once. The [Daypack example](https://github.com/exec-software/exec-nilf-mobile/blob/master/examples/daypack/src/main.matrix)
 shows how to wait for a matching release and adapt from one column to two.
-[Field Notes](https://github.com/exec-software/exec-nil-framework-mobile/blob/master/examples/fieldnotes/src/main.matrix)
+[Field Notes](https://github.com/exec-software/exec-nilf-mobile/blob/master/examples/fieldnotes/src/main.matrix)
 shows selection, the touch editing toolbar, and draft recovery.
 
 ## Compatibility and tests
 
 The control API is experimental. The [SDK used by package tests](framework-revision.txt)
 supports fixed canvases with continuous drawing. Responsive layouts, clipping,
-and on-demand drawing require the [extended canvas API](https://github.com/exec-software/exec-nil-framework/pull/54).
+and on-demand drawing require the [extended canvas API](https://github.com/exec-software/exec-nilf/pull/54).
 For keyboard requests, composition previews, and ordered text, key, and wheel
-events, use the [input extensions](https://github.com/exec-software/exec-nil-framework/pull/55).
+events, use the [input extensions](https://github.com/exec-software/exec-nilf/pull/55).
 The host provides accessibility integration. For platform widgets, use
 `nil.std.ui`. Displacer does not parse CSS.
 
@@ -87,3 +87,7 @@ python3 -B tests/test_button_display.py --sdk "$NIL_SDK"
 ```
 
 [Contributing](CONTRIBUTING.md) · [Contributors](contributors.md) · [Security](SECURITY.md) · [MIT license](LICENSE) · [Clay palette license](docs/displacer-license.txt)
+
+## Source package
+
+[Package NIL Displacer with Djinn](docs/djinn.md).
