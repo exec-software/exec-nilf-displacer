@@ -21,7 +21,10 @@ jobs:
           repository: exec-software/exec-nilf
           ref: ${{ steps.pin.outputs.revision }}
           path: framework
+          submodules: recursive
           persist-credentials: false
+      - name: Verify the framework checkout and its pinned source units
+        run: python3 -B package/tests/check_framework.py framework
       - name: Build the pinned SDK
         working-directory: framework
         env:

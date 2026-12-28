@@ -6,6 +6,8 @@ changes to behavior. Keep generated files, private paths and credentials out
 of commits. Original contributions use the [MIT license](LICENSE).
 
 Use Git, Python 3 and the [pinned NIL SDK](framework-revision.txt) with LLVM.
+If building the pinned SDK yourself, follow the
+[framework checkout guide](docs/adr/0002-framework-checkout.md#verification).
 Commit changes locally before running the consumer test. It fetches this
 repository at HEAD with a fresh package cache, then runs a separate application
 using the same lock for both the interpreter and native compiler.

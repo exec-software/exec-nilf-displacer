@@ -76,6 +76,11 @@ events, use the [input extensions](https://github.com/exec-software/exec-nilf/pu
 The host provides accessibility integration. For platform widgets, use
 `nil.std.ui`. Displacer does not parse CSS.
 
+The package workflow fetches the [framework's pinned source units](docs/adr/0002-framework-checkout.md)
+before building the SDK. When building from a local framework clone, run
+`git submodule update --init --recursive` in that clone after selecting the
+framework revision. Earlier single-tree revisions need no extra repositories.
+
 Set `NIL_SDK` to an LLVM-enabled SDK directory and run the Python 3 tests
 from this repository. The [consumer test](tests/contract.matrix) fetches the
 current Git commit and exercises both the interpreter and native compiler.
